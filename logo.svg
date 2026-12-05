@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200">
+  <title>Kessler Works logo (dark background)</title>
+  <rect width="640" height="200" rx="16" fill="#11151F"/>
+  <g transform="translate(110,100)">
+    <ellipse rx="70" ry="23" fill="none" stroke="#F2994A" stroke-width="3" transform="rotate(-18)"/>
+    <circle r="26" fill="#F2994A"/>
+    <path d="M-26 0 a26 26 0 0 0 52 0 z" fill="#C46A22"/>
+    <polygon points="-64,19 -55,12 -57,24" fill="#F2994A"/>
+    <polygon points="60,-30 69,-25 62,-18" fill="#F5F5F5"/>
+    <polygon points="42,20 49,15 51,24 44,27" fill="#F2994A"/>
+    <polygon points="-40,-31 -33,-36 -32,-27" fill="#F5F5F5"/>
+    <polygon points="68,-5 74,0 68,4" fill="#F2994A"/>
+  </g>
+  <text x="210" y="108" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="4" fill="#F5F5F5">KESSLER</text>
+  <text x="212" y="142" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="14" fill="#F2994A">WORKS</text>
+</svg>

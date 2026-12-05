@@ -1,0 +1,23 @@
+/* One small stylesheet for the whole site. Brand colours from kessler-works/brand. */
+:root {
+  --bg: #11151F;
+  --text: #E9EAEE;
+  --muted: #A3A8B6;
+  --accent: #F2994A;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+header img { width: 260px; max-width: 70%; height: auto; display: block; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 1.5rem 0 0.25rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; color: var(--accent); }
+p, li { margin: 0.5rem 0; }
+ul { padding-left: 1.25rem; }
+a { color: var(--accent); }
+.meta { color: var(--muted); margin-top: 0; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
